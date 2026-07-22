@@ -1,0 +1,54 @@
+# Écrire pour soi — PWA complète
+
+## Publication sur GitHub Pages
+
+1. Supprimez les anciens fichiers du dépôt.
+2. Décompressez le ZIP.
+3. Envoyez **le contenu du dossier**, pas le dossier lui-même.
+4. Vérifiez que ces fichiers sont visibles directement à la racine :
+
+```text
+index.html
+questions.json
+manifest.webmanifest
+service-worker.js
+reset.html
+icons/
+```
+
+5. Dans GitHub : `Settings > Pages`.
+6. Choisissez `Deploy from a branch`, branche `main`, dossier `/(root)`.
+7. Attendez 2 à 3 minutes.
+
+## Vérification obligatoire
+
+Dans GitHub, cliquez sur `index.html`.
+La première ligne doit être :
+
+```html
+<!doctype html>
+```
+
+Elle ne doit jamais commencer par `PNG`.
+
+## Si une ancienne erreur reste affichée
+
+Ouvrez :
+
+```text
+https://VOTRE-COMPTE.github.io/VOTRE-DEPOT/reset.html
+```
+
+puis cliquez sur **Nettoyer le cache**.
+
+## Fonctionnalités
+
+- 365 questions
+- une question par jour
+- sauvegarde automatique
+- historique et recherche
+- progression et série de jours
+- export/import
+- mode hors connexion
+- installation sur smartphone
+- design zen responsive
